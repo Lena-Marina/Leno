@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="soft_blue">#6995db</color>
+    <color name="intense_blue">#316ac4</color>
+    <color name="intense_blue_variant" >#3c78d6</color>
+    <color name="important" >#cf512b</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+
+    <color name="light_grey">#e6e6e6</color>
+
+    <color name="LightGreen">#1f7a1f</color>
+    <color name="limeGreen">#33cc33</color>
+    <color name="yellow">#ffd11a</color>
+    <color name="orange"> #ff7733</color>
+    <color name="mermaid">#80ffbf</color>
+    <color name="turquoise">#00cccc</color>
+    <color name="blue">#809fff</color>
+    <color name="violet">#9f80ff</color>
+    <color name="lila">#bf80ff</color>
+    <color name="rosa">#ff80bf</color>
+    <color name="mauve">#ff8080</color>
+
+
+
+
+</resources>

@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:layout_editor_absoluteX="88dp"
+    tools:layout_editor_absoluteY="123dp">
+
+    <!--Spalte mit Montag - Sonntag Text-->
+
+    <TextView
+        android:id="@+id/textViewFiller1"
+        android:layout_width="20dp"
+        android:layout_height="19dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="0dp"
+        android:text=""
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/textViewMonday"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.016" />
+
+    <TextView
+        android:id="@+id/textViewMonday"
+        android:layout_width="0dp"
+        android:layout_height="19dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="0dp"
+        android:text="Mo"
+        android:textAlignment="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/textViewTuesday"
+        app:layout_constraintStart_toEndOf="@+id/textViewFiller1"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.016" />
+
+    <TextView
+        android:id="@+id/textViewTuesday"
+        android:layout_width="0dp"
+        android:layout_height="19dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="0dp"
+        android:text="Di"
+        android:textAlignment="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/textViewWednesday"
+        app:layout_constraintStart_toEndOf="@+id/textViewMonday"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.016" />
+
+    <TextView
+        android:id="@+id/textViewWednesday"
+        android:layout_width="0dp"
+        android:layout_height="19dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="0dp"
+        android:text="Mi"
+        android:textAlignment="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/textViewThursday"
+        app:layout_constraintStart_toEndOf="@+id/textViewTuesday"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.016" />
+
+    <TextView
+        android:id="@+id/textViewThursday"
+        android:layout_width="0dp"
+        android:layout_height="19dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="0dp"
+        android:text="Do"
+        android:textAlignment="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/textViewFriday"
+        app:layout_constraintStart_toEndOf="@+id/textViewWednesday"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.016" />
+
+    <TextView
+        android:id="@+id/textViewFriday"
+        android:layout_width="0dp"
+        android:layout_height="19dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="0dp"
+        android:text="Fr"
+        android:textAlignment="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/textViewSaturday"
+        app:layout_constraintStart_toEndOf="@+id/textViewThursday"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.016" />
+
+    <TextView
+        android:id="@+id/textViewSaturday"
+        android:layout_width="0dp"
+        android:layout_height="19dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="0dp"
+        android:text="Sa"
+        android:textAlignment="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/textViewSunday"
+        app:layout_constraintStart_toEndOf="@+id/textViewFriday"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.016" />
+
+    <TextView
+        android:id="@+id/textViewSunday"
+        android:layout_width="0dp"
+        android:layout_height="19dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="0dp"
+        android:text="So"
+        android:textAlignment="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/textViewSaturday"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.016" />
+
+
+    <!--Spalte mit Datums-->
+    <TextView
+        android:id="@+id/textViewFiller2"
+        android:layout_width="20dp"
+        android:layout_height="19dp"
+        android:layout_marginStart="0dp"
+        android:text=""
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/textViewDateMo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewFiller1"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/textViewDateMo"
+        android:layout_width="0dp"
+        android:layout_height="19dp"
+        android:text="01.01."
+        android:textAlignment="center"
+
+        app:layout_constraintStart_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintEnd_toStartOf="@+id/textViewDateTu"
+        app:layout_constraintTop_toBottomOf="@+id/textViewMonday" />
+
+    <TextView
+        android:id="@+id/textViewDateTu"
+        android:layout_width="0dp"
+        android:layout_height="19dp"
+        android:text="01.01."
+        android:textAlignment="center"
+
+        app:layout_constraintStart_toEndOf="@+id/textViewDateMo"
+        app:layout_constraintEnd_toStartOf="@+id/textViewDateWe"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTuesday" />
+
+    <TextView
+        android:id="@+id/textViewDateWe"
+        android:layout_width="0dp"
+        android:layout_height="19dp"
+        android:text="01.01."
+        android:textAlignment="center"
+
+        app:layout_constraintStart_toEndOf="@+id/textViewDateTu"
+        app:layout_constraintEnd_toStartOf="@+id/textViewDateTh"
+        app:layout_constraintTop_toBottomOf="@+id/textViewWednesday" />
+
+    <TextView
+        android:id="@+id/textViewDateTh"
+        android:layout_width="0dp"
+        android:layout_height="19dp"
+        android:text="01.01."
+        android:textAlignment="center"
+
+        app:layout_constraintStart_toEndOf="@+id/textViewDateWe"
+        app:layout_constraintEnd_toStartOf="@+id/textViewDateFr"
+        app:layout_constraintTop_toBottomOf="@+id/textViewThursday" />
+
+    <TextView
+        android:id="@+id/textViewDateFr"
+        android:layout_width="0dp"
+        android:layout_height="19dp"
+        android:text="01.01."
+        android:textAlignment="center"
+
+        app:layout_constraintStart_toEndOf="@+id/textViewDateTh"
+        app:layout_constraintEnd_toStartOf="@+id/textViewDateSa"
+        app:layout_constraintTop_toBottomOf="@+id/textViewFriday" />
+
+    <TextView
+        android:id="@+id/textViewDateSa"
+        android:layout_width="0dp"
+        android:layout_height="19dp"
+        android:text="01.01."
+        android:textAlignment="center"
+
+        app:layout_constraintStart_toEndOf="@+id/textViewDateFr"
+        app:layout_constraintEnd_toStartOf="@+id/textViewDateSu"
+        app:layout_constraintTop_toBottomOf="@+id/textViewSaturday" />
+
+    <TextView
+        android:id="@+id/textViewDateSu"
+        android:layout_width="0dp"
+        android:layout_height="19dp"
+        android:text="01.01."
+        android:textAlignment="center"
+
+        app:layout_constraintStart_toEndOf="@+id/textViewDateSa"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewSunday" />
+
+
+
+    <!--Uhrzeiten-->
+    <TextView
+        android:id="@+id/textViewTime7"
+        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="5dp"
+
+        android:text="07"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewFiller2"
+        app:layout_constraintBottom_toTopOf="@+id/textViewTime8"/>
+
+    <TextView
+        android:id="@+id/textViewTime8"
+        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="5dp"
+
+        android:text="08"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTime7"
+        app:layout_constraintBottom_toTopOf="@+id/textViewTime9"/>
+
+    <TextView
+        android:id="@+id/textViewTime9"
+        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="5dp"
+
+        android:text="09"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTime8"
+        app:layout_constraintBottom_toTopOf="@+id/textViewTime10"/>
+
+    <TextView
+        android:id="@+id/textViewTime10"
+        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="5dp"
+
+        android:text="10"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTime9"
+        app:layout_constraintBottom_toTopOf="@+id/textViewTime11"/>
+
+    <TextView
+        android:id="@+id/textViewTime11"
+        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="5dp"
+
+        android:text="11"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTime10"
+        app:layout_constraintBottom_toTopOf="@+id/textViewTime12"/>
+
+    <TextView
+        android:id="@+id/textViewTime12"
+        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="5dp"
+
+        android:text="12"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTime11"
+        app:layout_constraintBottom_toTopOf="@+id/textViewTime13"/>
+
+    <TextView
+        android:id="@+id/textViewTime13"
+        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="5dp"
+
+        android:text="13"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTime12"
+        app:layout_constraintBottom_toTopOf="@+id/textViewTime14"/>
+
+    <TextView
+        android:id="@+id/textViewTime14"
+        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="5dp"
+
+        android:text="14"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTime13"
+        app:layout_constraintBottom_toTopOf="@+id/textViewTime15"/>
+
+    <TextView
+        android:id="@+id/textViewTime15"
+        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="5dp"
+
+        android:text="15"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTime14"
+        app:layout_constraintBottom_toTopOf="@+id/textViewTime16"/>
+
+    <TextView
+        android:id="@+id/textViewTime16"
+        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="5dp"
+
+        android:text="16"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTime15"
+        app:layout_constraintBottom_toTopOf="@+id/textViewTime17"/>
+
+    <TextView
+        android:id="@+id/textViewTime17"
+        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="5dp"
+
+        android:text="17"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTime16"
+        app:layout_constraintBottom_toTopOf="@+id/textViewTime18"/>
+
+    <TextView
+        android:id="@+id/textViewTime18"
+        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="5dp"
+
+        android:text="18"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTime17"
+        app:layout_constraintBottom_toTopOf="@+id/textViewTime19"/>
+
+    <TextView
+        android:id="@+id/textViewTime19"
+        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="5dp"
+
+        android:text="19"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTime18"
+        app:layout_constraintBottom_toTopOf="@+id/textViewTime20"/>
+
+    <TextView
+        android:id="@+id/textViewTime20"
+        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="5dp"
+
+        android:text="20"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFiller2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTime19"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+
+
+    <!-- horizontale graue Linien-->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/light_grey"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/light_grey"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewDateMo" />
+
+
+
+
+    <!-- vertikale graue Linien-->
+    <View
+        android:id="@+id/lineLeftToMo"
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:background="@color/light_grey"
+        app:layout_constraintStart_toEndOf="@+id/textViewFiller1"
+        app:layout_constraintTop_toTopOf="@+id/textViewFiller2" />
+
+    <View
+        android:id="@+id/lineLeftToTu"
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:background="@color/light_grey"
+        app:layout_constraintStart_toEndOf="@+id/textViewMonday"
+        app:layout_constraintTop_toTopOf="@+id/textViewFiller2" />
+
+    <View
+        android:id="@+id/lineLeftToWe"
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:background="@color/light_grey"
+        app:layout_constraintStart_toEndOf="@+id/textViewTuesday"
+        app:layout_constraintTop_toTopOf="@+id/textViewFiller2" />
+
+    <View
+        android:id="@+id/lineLeftToTh"
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:background="@color/light_grey"
+        app:layout_constraintStart_toEndOf="@+id/textViewWednesday"
+        app:layout_constraintTop_toTopOf="@+id/textViewFiller2" />
+
+    <View
+        android:id="@+id/lineLeftToFr"
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:background="@color/light_grey"
+        app:layout_constraintStart_toEndOf="@+id/textViewThursday"
+        app:layout_constraintTop_toTopOf="@+id/textViewFiller2" />
+
+    <View
+        android:id="@+id/lineLeftToSa"
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:background="@color/light_grey"
+        app:layout_constraintStart_toEndOf="@+id/textViewFriday"
+        app:layout_constraintTop_toTopOf="@+id/textViewFiller2" />
+
+    <View
+        android:id="@+id/lineLeftToSu"
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:background="@color/light_grey"
+        app:layout_constraintStart_toEndOf="@+id/textViewSaturday"
+        app:layout_constraintTop_toTopOf="@+id/textViewFiller2" />
+
+    <Button
+        android:id="@+id/btn_backToThisWeek"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="this Week"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/textViewTime20" />
+
+    <!--Test-->
+    <!--
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+
+        android:layout_marginTop="-10dp"
+        android:layout_marginStart="0dp"
+        android:layout_marginEnd="2.5dp"
+
+        android:background="@color/soft_blue"
+        android:textColor="@color/white"
+        android:text="10:00\nMAC\nF2.04"
+        android:textAlignment="center"
+
+        app:layout_constraintEnd_toEndOf="@+id/textViewFriday"
+        app:layout_constraintStart_toStartOf="@+id/textViewFriday"
+        app:layout_constraintTop_toTopOf="@+id/textViewTime10"
+
+        />
+       -->
+
+</androidx.constraintlayout.widget.ConstraintLayout>
